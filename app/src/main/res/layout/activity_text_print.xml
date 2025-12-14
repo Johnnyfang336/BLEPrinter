@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/slate_50"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/white"
+        android:elevation="2dp"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:tint="@color/slate_600" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/text_print_title"
+            android:textColor="@color/slate_900"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Bluetooth Status -->
+        <LinearLayout
+            android:id="@+id/bluetooth_status"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_bluetooth_disconnected"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@android:drawable/stat_sys_data_bluetooth"
+                android:tint="@color/slate_600" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Card Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Text or Label Section -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_or_label_title"
+                    android:textColor="@color/slate_800"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/print_mode_label"
+                        android:textColor="@color/slate_600"
+                        android:textSize="14sp"
+                        android:layout_marginEnd="8dp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_print_mode"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:background="@android:drawable/btn_dropdown"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:spinnerMode="dropdown" />
+                </LinearLayout>
+
+                <!-- Parameter Buttons (2 rows) -->
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:columnCount="3"
+                    android:rowCount="2">
+
+                    <Button
+                        android:id="@+id/btn_param_width"
+                        android:layout_width="0dp"
+                        android:layout_height="42dp"
+                        android:layout_row="0"
+                        android:layout_column="0"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginEnd="6dp"
+                        android:background="@drawable/bg_param_button_selected"
+                        android:text="@string/param_width_default"
+                        android:textColor="@color/blue_600"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:gravity="center_horizontal|top"
+                        android:paddingTop="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <Button
+                        android:id="@+id/btn_param_margin"
+                        android:layout_width="0dp"
+                        android:layout_height="42dp"
+                        android:layout_row="0"
+                        android:layout_column="1"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginEnd="6dp"
+                        android:background="@drawable/bg_param_button_normal"
+                        android:text="@string/param_margin_default"
+                        android:textColor="@color/slate_600"
+                        android:textSize="11sp"
+                        android:maxLines="2"
+                        android:gravity="center_horizontal|top"
+                        android:paddingTop="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <Button
+                        android:id="@+id/btn_param_line_spacing"
+                        android:layout_width="0dp"
+                        android:layout_height="42dp"
+                        android:layout_row="0"
+                        android:layout_column="2"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginStart="6dp"
+                        android:background="@drawable/bg_param_button_normal"
+                        android:text="@string/param_line_spacing_default"
+                        android:textColor="@color/slate_600"
+                        android:textSize="11sp"
+                        android:maxLines="2"
+                        android:gravity="center_horizontal|top"
+                        android:paddingTop="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <Button
+                        android:id="@+id/btn_param_letter_spacing"
+                        android:layout_width="0dp"
+                        android:layout_height="42dp"
+                        android:layout_row="1"
+                        android:layout_column="0"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="6dp"
+                        android:background="@drawable/bg_param_button_normal"
+                        android:text="@string/param_letter_spacing_default"
+                        android:textColor="@color/slate_600"
+                        android:textSize="11sp"
+                        android:maxLines="2"
+                        android:gravity="center_horizontal|top"
+                        android:paddingTop="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <Button
+                        android:id="@+id/btn_param_text_size"
+                        android:layout_width="0dp"
+                        android:layout_height="42dp"
+                        android:layout_row="1"
+                        android:layout_column="1"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginEnd="6dp"
+                        android:background="@drawable/bg_param_button_normal"
+                        android:text="@string/param_text_size_default"
+                        android:textColor="@color/slate_600"
+                        android:textSize="11sp"
+                        android:maxLines="2"
+                        android:gravity="center_horizontal|top"
+                        android:paddingTop="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <Button
+                        android:id="@+id/btn_param_first_line_indent"
+                        android:layout_width="0dp"
+                        android:layout_height="42dp"
+                        android:layout_row="1"
+                        android:layout_column="2"
+                        android:layout_rowWeight="1"
+                        android:layout_columnWeight="1"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginStart="6dp"
+                        android:background="@drawable/bg_param_button_normal"
+                        android:text="@string/param_first_line_indent_default"
+                        android:textColor="@color/slate_600"
+                        android:textSize="11sp"
+                        android:maxLines="2"
+                        android:gravity="center_horizontal|top"
+                        android:paddingTop="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </GridLayout>
+
+                <!-- SeekBar -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp">
+
+                    <TextView
+                        android:id="@+id/tv_seekbar_min"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:text="30mm"
+                        android:textColor="@color/slate_400"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:id="@+id/tv_seekbar_max"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:text="55mm"
+                        android:textColor="@color/slate_400"
+                        android:textSize="11sp" />
+
+                    <SeekBar
+                        android:id="@+id/seekbar_param"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/tv_seekbar_min"
+                        android:layout_marginTop="4dp"
+                        android:min="30"
+                        android:max="55"
+                        android:progress="48" />
+                </RelativeLayout>
+
+                <!-- Text Input Container (Centered) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_weight="1"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <EditText
+                        android:id="@+id/edit_text_input"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:minWidth="200dp"
+                        android:background="@color/transparent"
+                        android:gravity="start|top"
+                        android:hint="@string/text_input_hint"
+                        android:inputType="textMultiLine"
+                        android:textColor="@color/slate_700"
+                        android:textColorHint="@color/slate_300"
+                        android:textSize="18sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_preview"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="@string/btn_preview"
+                android:textAllCaps="false"
+                android:textColor="@color/slate_900"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/slate_200"
+                app:cornerRadius="20dp"
+                app:elevation="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_print"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="@string/btn_print"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/slate_900"
+                app:cornerRadius="20dp"
+                app:elevation="0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
+
+

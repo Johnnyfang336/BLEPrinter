@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/slate_50"
+    android:orientation="vertical">
+
+    <!-- Toolbar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/white"
+        android:elevation="2dp"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:tint="@color/slate_600" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/barcode_print_title"
+            android:textColor="@color/slate_900"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Type Selection Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Type Buttons -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:id="@+id/btn_type_qr"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_card"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@android:drawable/ic_menu_view"
+                                android:tint="@color/red_600" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="@string/barcode_type_qr"
+                                android:textColor="@color/slate_700"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/btn_type_code128"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_card"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@android:drawable/ic_menu_view"
+                                android:tint="@color/slate_400" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:text="@string/barcode_type_code128"
+                                android:textColor="@color/slate_400"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Format Selection (2x2 Grid) -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="4dp"
+                        android:text="@string/barcode_format_label"
+                        android:textColor="@color/slate_700"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <!-- QR Code Formats -->
+                    <GridLayout
+                        android:id="@+id/grid_qr_formats"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:columnCount="2"
+                        android:rowCount="2"
+                        android:visibility="gone">
+
+                        <Button
+                            android:id="@+id/btn_format_qr_code"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="0"
+                            android:layout_column="0"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginEnd="6dp"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_param_button_selected"
+                            android:text="@string/barcode_format_qr_code"
+                            android:textColor="@color/blue_600"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <Button
+                            android:id="@+id/btn_format_data_matrix"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="0"
+                            android:layout_column="1"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginStart="6dp"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_param_button_normal"
+                            android:text="@string/barcode_format_data_matrix"
+                            android:textColor="@color/slate_600"
+                            android:textSize="11sp"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <Button
+                            android:id="@+id/btn_format_pdf417"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="1"
+                            android:layout_column="0"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginEnd="6dp"
+                            android:background="@drawable/bg_param_button_normal"
+                            android:text="@string/barcode_format_pdf417"
+                            android:textColor="@color/slate_600"
+                            android:textSize="11sp"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <Button
+                            android:id="@+id/btn_format_aztec"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="1"
+                            android:layout_column="1"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginStart="6dp"
+                            android:background="@drawable/bg_param_button_normal"
+                            android:text="@string/barcode_format_aztec"
+                            android:textColor="@color/slate_600"
+                            android:textSize="11sp"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </GridLayout>
+
+                    <!-- Barcode Formats -->
+                    <GridLayout
+                        android:id="@+id/grid_barcode_formats"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:columnCount="2"
+                        android:rowCount="2"
+                        android:visibility="gone">
+
+                        <Button
+                            android:id="@+id/btn_format_code128"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="0"
+                            android:layout_column="0"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginEnd="6dp"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_param_button_selected"
+                            android:text="@string/barcode_format_code128"
+                            android:textColor="@color/blue_600"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <Button
+                            android:id="@+id/btn_format_code39"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="0"
+                            android:layout_column="1"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginStart="6dp"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/bg_param_button_normal"
+                            android:text="@string/barcode_format_code39"
+                            android:textColor="@color/slate_600"
+                            android:textSize="11sp"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <Button
+                            android:id="@+id/btn_format_ean13"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="1"
+                            android:layout_column="0"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginEnd="6dp"
+                            android:background="@drawable/bg_param_button_normal"
+                            android:text="@string/barcode_format_ean13"
+                            android:textColor="@color/slate_600"
+                            android:textSize="11sp"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <Button
+                            android:id="@+id/btn_format_upca"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_row="1"
+                            android:layout_column="1"
+                            android:layout_rowWeight="1"
+                            android:layout_columnWeight="1"
+                            android:layout_marginStart="6dp"
+                            android:background="@drawable/bg_param_button_normal"
+                            android:text="@string/barcode_format_upca"
+                            android:textColor="@color/slate_600"
+                            android:textSize="11sp"
+                            android:maxLines="2"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </GridLayout>
+
+                    <!-- Width Label -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="4dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/width_label"
+                            android:textColor="@color/slate_700"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tv_current_width_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:text="48mm"
+                            android:textColor="@color/slate_600"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <!-- Width SeekBar -->
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/tv_seekbar_width_min"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:text="30mm"
+                            android:textColor="@color/slate_400"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/tv_seekbar_width_max"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:text="55mm"
+                            android:textColor="@color/slate_400"
+                            android:textSize="11sp" />
+
+                        <SeekBar
+                            android:id="@+id/seekbar_width"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/tv_seekbar_width_min"
+                            android:layout_marginTop="4dp"
+                            android:min="30"
+                            android:max="55"
+                            android:progress="48" />
+                    </RelativeLayout>
+
+                    <!-- Content Input -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="4dp"
+                        android:text="@string/barcode_content_label"
+                        android:textColor="@color/slate_700"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/edit_barcode_content"
+                        style="@style/InputStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/barcode_input_hint_url"
+                        android:inputType="text"
+                        android:maxLines="3" />
+
+                    <!-- Preview Area -->
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/bg_input"
+                        android:gravity="center">
+
+                        <TextView
+                            android:id="@+id/text_preview_empty"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="@string/barcode_preview_empty"
+                            android:textColor="@color/slate_400"
+                            android:textSize="14sp" />
+
+                        <ImageView
+                            android:id="@+id/image_barcode_preview"
+                            android:layout_width="200dp"
+                            android:layout_height="200dp"
+                            android:layout_gravity="center"
+                            android:scaleType="fitCenter"
+                            android:visibility="gone" />
+                    </FrameLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Print Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_print"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="@string/btn_print_barcode"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/slate_900"
+                app:cornerRadius="20dp"
+                app:elevation="0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+

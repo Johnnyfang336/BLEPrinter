@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.BLEPRINT" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/slate_900</item>
+        <item name="colorPrimaryVariant">@color/slate_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/red_600</item>
+        <item name="colorSecondaryVariant">@color/red_600</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/slate_50</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    
+    <!-- 卡片样式 -->
+    <style name="CardStyle">
+        <item name="cardCornerRadius">@dimen/radius_2xl</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="contentPadding">@dimen/spacing_lg</item>
+    </style>
+    
+    <!-- 标题文本样式 -->
+    <style name="TextTitle">
+        <item name="android:textSize">@dimen/text_xl</item>
+        <item name="android:textColor">@color/slate_900</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+    <!-- 副标题文本样式 -->
+    <style name="TextSubtitle">
+        <item name="android:textSize">@dimen/text_base</item>
+        <item name="android:textColor">@color/slate_600</item>
+    </style>
+    
+    <!-- 小标题文本样式 -->
+    <style name="TextLabel">
+        <item name="android:textSize">@dimen/text_xs</item>
+        <item name="android:textColor">@color/slate_400</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    
+    <!-- 输入框样式 -->
+    <style name="InputStyle">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:padding">@dimen/spacing_lg</item>
+        <item name="android:textSize">@dimen/text_lg</item>
+        <item name="android:textColor">@color/slate_800</item>
+        <item name="android:textColorHint">@color/slate_300</item>
+    </style>
+    
+    <!-- 打印按钮样式 -->
+    <style name="ButtonPrint">
+        <item name="android:background">@drawable/bg_button_print</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_lg</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">@dimen/spacing_lg</item>
+        <item name="android:paddingBottom">@dimen/spacing_lg</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>
+
+

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BLEPRINT</string>
+    
+    <!-- 主界面 -->
+    <string name="welcome_title">开始打印</string>
+    <string name="welcome_subtitle">选择一个功能模式</string>
+    <string name="menu_section_title">功能菜单</string>
+    
+    <!-- 菜单项 -->
+    <string name="menu_text_title">文本或标签</string>
+    <string name="menu_text_desc">简单文字排版</string>
+    <string name="menu_image_title">图片</string>
+    <string name="menu_image_desc">照片与插图</string>
+    <string name="menu_barcode_title">条码</string>
+    <string name="menu_barcode_desc">一维码/二维码</string>
+    <string name="menu_label_title">标签</string>
+    <string name="menu_label_desc">商品价格标签</string>
+    
+    <!-- 蓝牙 -->
+    <string name="bluetooth_connect">连接</string>
+    <string name="bluetooth_connecting">连接中…</string>
+    <string name="bluetooth_connected">已连接</string>
+    <string name="bluetooth_select_title">选择蓝牙打印机</string>
+    <string name="bluetooth_no_devices">未找到已配对的打印机</string>
+    <string name="bluetooth_permission_required">需要蓝牙权限</string>
+    <string name="bluetooth_disabled_title">蓝牙未开启</string>
+    <string name="bluetooth_disabled_message">要连接打印机，请先打开蓝牙。</string>
+    <string name="bluetooth_enable">打开蓝牙</string>
+    <string name="bluetooth_enable_cancelled">已取消打开蓝牙</string>
+    
+    <!-- 文本打印 -->
+    <string name="text_print_title">文本或标签打印</string>
+    <string name="text_content_label">文本内容</string>
+    <string name="text_input_hint">点击此处输入要打印的文本…</string>
+    <string name="btn_print">打印</string>
+    <string name="btn_printing">打印中…</string>
+    <string name="btn_preview">预览</string>
+    <string name="preview_dialog_title">打印预览</string>
+    <string name="preview_dialog_message">这是最终打印效果，确认无误后点击打印</string>
+    <string name="btn_confirm_print">确认打印</string>
+    <string name="btn_cancel">取消</string>
+    
+    <!-- 打印参数 -->
+    <string name="param_width">宽度</string>
+    <string name="param_margin">边距</string>
+    <string name="param_line_spacing">行距</string>
+    <string name="param_letter_spacing">字距</string>
+    <string name="param_text_size">字号</string>
+    <string name="param_first_line_indent">首行缩进</string>
+    <string name="param_width_default">宽度\n48mm</string>
+    <string name="param_margin_default">边距\n2mm</string>
+    <string name="param_line_spacing_default">行距\n1.5x</string>
+    <string name="param_letter_spacing_default">字距\n0mm</string>
+    <string name="param_text_size_default">字号\n32px</string>
+    <string name="param_first_line_indent_default">首行缩进\n0mm</string>
+    
+    <!-- 文本或标签打印模式 -->
+    <string name="text_or_label_title">文本或标签</string>
+    <string name="print_mode_label">打印模式:</string>
+    <string name="print_mode_text">文本（默认）</string>
+    <string name="print_mode_label_30">标签长度 30mm</string>
+    <string name="print_mode_label_50">标签长度 50mm</string>
+    <string name="print_mode_label_60">标签长度 60mm</string>
+    <string name="print_mode_custom">自定义...</string>
+    <string name="print_mode_label_custom">标签长度 %dmm</string>
+    
+    <!-- 自定义标签长度对话框 -->
+    <string name="dialog_custom_label_title">自定义标签长度</string>
+    <string name="dialog_label_length_hint">请输入标签长度（mm）</string>
+    <string name="dialog_label_length_min">最小值：30mm</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="toast_label_length_invalid">标签长度必须≥30mm</string>
+    
+    <!-- 条码打印 -->
+    <string name="barcode_print_title">条码工具</string>
+    <string name="barcode_type_qr">二维码</string>
+    <string name="barcode_type_code128">条形码</string>
+    <string name="barcode_content_label">内容</string>
+    <string name="barcode_input_hint_url">https://example.com</string>
+    <string name="barcode_input_hint_code">123456789</string>
+    <string name="barcode_input_hint_ean13">12位数字（例如：123456789012）</string>
+    <string name="barcode_input_hint_upca">11位数字（例如：12345678901）</string>
+    <string name="barcode_preview_empty">输入文本以生成预览</string>
+    <string name="btn_print_barcode">打印条码</string>
+    
+    <!-- 条码格式选项 -->
+    <string name="barcode_format_label">格式</string>
+    <string name="width_label">宽度</string>
+    <string name="barcode_format_qr_code">QR Code</string>
+    <string name="barcode_format_data_matrix">Data Matrix</string>
+    <string name="barcode_format_pdf417">PDF417</string>
+    <string name="barcode_format_aztec">Aztec</string>
+    <string name="barcode_format_code128">Code 128</string>
+    <string name="barcode_format_code39">Code 39</string>
+    <string name="barcode_format_ean13">EAN-13</string>
+    <string name="barcode_format_upca">UPC-A</string>
+    
+    <!-- 标签设计 -->
+    <string name="label_print_title">标签设计</string>
+    <string name="label_size_title">标签尺寸</string>
+    <string name="label_size_40x30">40x30mm\n(标准)</string>
+    <string name="label_size_50x30">50x30mm\n(宽型)</string>
+    <string name="label_size_40x60">40x60mm\n(长型)</string>
+    <string name="label_size_custom">自定义\n尺寸</string>
+    <string name="label_custom_width">宽度 (mm)</string>
+    <string name="label_custom_height">长度 (mm)</string>
+    <string name="label_width_hint">≤55</string>
+    <string name="label_height_hint">任意</string>
+    <string name="label_content">标签内容</string>
+    <string name="label_content_hint">输入标签文本内容…\n\n例如：\n苹果\n陕西红富士\n¥5.99/斤</string>
+    <string name="btn_print_label">打印标签</string>
+    <string name="toast_width_exceed">宽度不能超过55mm</string>
+    <string name="toast_size_invalid">请输入有效的尺寸</string>
+    
+    <!-- 图片打印 -->
+    <string name="image_print_title">图片打印</string>
+    <string name="btn_select_image">选择图片</string>
+    <string name="btn_print_image">打印图片</string>
+    <string name="image_preview_empty">点击按钮选择要打印的图片</string>
+    
+    <!-- 提示信息 -->
+    <string name="toast_connect_printer_first">请先连接打印机</string>
+    <string name="toast_input_empty">请输入内容</string>
+    <string name="toast_print_success">打印成功</string>
+    <string name="toast_print_failed">打印失败</string>
+    <string name="toast_no_image_selected">请先选择图片</string>
+    
+    <!-- 权限相关 -->
+    <string name="permission_bluetooth_title">需要蓝牙权限</string>
+    <string name="permission_bluetooth_message">BLEPRINT需要蓝牙权限来连接打印机。\n\n根据您的系统版本需要以下权限：\n• Android 12及以上：蓝牙连接和扫描权限\n• Android 10-11：蓝牙权限和位置权限（系统要求，应用不会使用位置信息）</string>
+    <string name="permission_grant">授予权限</string>
+    <string name="permission_later">稍后</string>
+    <string name="permission_denied_title">权限被拒绝</string>
+    <string name="permission_denied_message">应用需要蓝牙权限才能连接打印机。\n\n请点击"前往设置"手动开启权限：\n设置 → 应用 → BLEPRINT → 权限</string>
+    <string name="permission_denied_settings">前往设置</string>
+    <string name="permission_denied_cancel">取消</string>
+    <string name="permission_ok">我知道了</string>
+    <string name="permission_granted">蓝牙权限已授予</string>
+    <string name="permission_required_for_printer">需要蓝牙权限才能连接打印机</string>
+    
+    <!-- 打印浓度设置 -->
+    <string name="print_density_title">打印浓度</string>
+    <string name="print_density_light">淡</string>
+    <string name="print_density_normal">标准</string>
+    <string name="print_density_dark">深</string>
+    <string name="print_density_adjust">微调</string>
+    
+    <!-- Java代码中的错误提示 -->
+    <string name="error_bitmap_empty">Bitmap 为空</string>
+    <string name="error_printer_not_connected">未连接打印机</string>
+    <string name="error_density_command_failed">发送浓度命令失败（继续打印）：</string>
+    <string name="error_text_conversion_failed">文本转换失败：</string>
+    <string name="error_barcode_type_unsupported">不支持的条码类型：</string>
+    <string name="error_barcode_conversion_failed">条码转换失败：</string>
+    <string name="error_label_conversion_failed">标签转换失败：</string>
+    <string name="error_barcode_generation_failed">条码生成失败: </string>
+    <string name="error_qrcode_generation_failed">二维码生成失败: </string>
+    <string name="error_ean13_format">EAN-13 需要12位数字（例如：123456789012）</string>
+    <string name="error_upca_format">UPC-A 需要11位数字（例如：12345678901）</string>
+    <string name="default_label_content">标签内容</string>
+    <string name="error_storage_permission_required">需要存储权限来选择图片</string>
+    <string name="device_unnamed">未命名设备</string>
+    <string name="error_bluetooth">蓝牙错误: </string>
+    <string name="status_connected">已连接</string>
+    <string name="label_price">价格 :</string>
+    <string name="label_tag">标签: </string>
+</resources>

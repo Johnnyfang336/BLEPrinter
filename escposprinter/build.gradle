@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.library'
+    id 'maven-publish'
+}
+
+def libraryVersionCode = 3003000
+def libraryVersionName = "3.3.0"
+
+android {
+    namespace = 'com.dantsu.escposprinter'
+    compileSdk 34
+
+    defaultConfig {
+        minSdkVersion 16
+        targetSdkVersion 34
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.zxing:core:3.4.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}
+
+
+// Maven 发布配置（可选，仅用于库发布）
+// 如果不需要发布到 Maven，可以注释掉此部分
+/*
+afterEvaluate {
+    publishing {
+        publications {
+            release(MavenPublication) {
+                from components.release
+                
+                groupId = 'com.github.DantSu'
+                artifactId = 'ESCPOS-ThermalPrinter-Android'
+                version = libraryVersionName
+                
+                pom {
+                    name = 'Android library for ESC/POS Thermal Printer'
+                    description = 'Useful library to help Android developers to print with (Bluetooth, TCP, USB) ESC/POS thermal printers.'
+                }
+            }
+        }
+    }
+}
+*/

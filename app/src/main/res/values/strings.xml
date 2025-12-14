@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BLEPRINT</string>
+    
+    <!-- Main Screen -->
+    <string name="welcome_title">Start Printing</string>
+    <string name="welcome_subtitle">Select a function mode</string>
+    <string name="menu_section_title">Menu</string>
+    
+    <!-- Menu Items -->
+    <string name="menu_text_title">Text or Label</string>
+    <string name="menu_text_desc">Simple text layout</string>
+    <string name="menu_image_title">Image</string>
+    <string name="menu_image_desc">Photos and illustrations</string>
+    <string name="menu_barcode_title">Barcode</string>
+    <string name="menu_barcode_desc">1D/2D barcodes</string>
+    <string name="menu_label_title">Label</string>
+    <string name="menu_label_desc">Product price labels</string>
+    
+    <!-- Bluetooth -->
+    <string name="bluetooth_connect">Connect</string>
+    <string name="bluetooth_connecting">Connecting…</string>
+    <string name="bluetooth_connected">Connected</string>
+    <string name="bluetooth_select_title">Select Bluetooth Printer</string>
+    <string name="bluetooth_no_devices">No paired printers found</string>
+    <string name="bluetooth_permission_required">Bluetooth permission required</string>
+    <string name="bluetooth_disabled_title">Bluetooth is Off</string>
+    <string name="bluetooth_disabled_message">Turn on Bluetooth to connect to the printer.</string>
+    <string name="bluetooth_enable">Turn On Bluetooth</string>
+    <string name="bluetooth_enable_cancelled">Bluetooth enable cancelled</string>
+    
+    <!-- Text Print -->
+    <string name="text_print_title">Text or Label Print</string>
+    <string name="text_content_label">Text Content</string>
+    <string name="text_input_hint">Click here to enter text to print…</string>
+    <string name="btn_print">Print</string>
+    <string name="btn_printing">Printing…</string>
+    <string name="btn_preview">Preview</string>
+    <string name="preview_dialog_title">Print Preview</string>
+    <string name="preview_dialog_message">This is the final print result, click Print to confirm</string>
+    <string name="btn_confirm_print">Confirm Print</string>
+    <string name="btn_cancel">Cancel</string>
+    
+    <!-- Print Parameters -->
+    <string name="param_width">Width</string>
+    <string name="param_margin">Margin</string>
+    <string name="param_line_spacing">Line Spacing</string>
+    <string name="param_letter_spacing">Letter Spacing</string>
+    <string name="param_text_size">Text Size</string>
+    <string name="param_first_line_indent">First Line Indent</string>
+    <string name="param_width_default">Width\n48mm</string>
+    <string name="param_margin_default">Margin\n2mm</string>
+    <string name="param_line_spacing_default">Line\n1.5x</string>
+    <string name="param_letter_spacing_default">Letter\n0mm</string>
+    <string name="param_text_size_default">Size\n32px</string>
+    <string name="param_first_line_indent_default">Indent\n0mm</string>
+    
+    <!-- Text or Label Print Mode -->
+    <string name="text_or_label_title">Text or Label</string>
+    <string name="print_mode_label">Print Mode:</string>
+    <string name="print_mode_text">Text (Default)</string>
+    <string name="print_mode_label_30">Label Length 30mm</string>
+    <string name="print_mode_label_50">Label Length 50mm</string>
+    <string name="print_mode_label_60">Label Length 60mm</string>
+    <string name="print_mode_custom">Custom...</string>
+    <string name="print_mode_label_custom">Label Length %dmm</string>
+    
+    <!-- Custom Label Length Dialog -->
+    <string name="dialog_custom_label_title">Custom Label Length</string>
+    <string name="dialog_label_length_hint">Enter label length (mm)</string>
+    <string name="dialog_label_length_min">Minimum: 30mm</string>
+    <string name="dialog_confirm">OK</string>
+    <string name="toast_label_length_invalid">Label length must be ≥30mm</string>
+    
+    <!-- Barcode Print -->
+    <string name="barcode_print_title">Barcode Tool</string>
+    <string name="barcode_type_qr">QR Code</string>
+    <string name="barcode_type_code128">Barcode</string>
+    <string name="barcode_content_label">Content</string>
+    <string name="barcode_input_hint_url">https://example.com</string>
+    <string name="barcode_input_hint_code">123456789</string>
+    <string name="barcode_input_hint_ean13">12 digits (e.g., 123456789012)</string>
+    <string name="barcode_input_hint_upca">11 digits (e.g., 12345678901)</string>
+    <string name="barcode_preview_empty">Enter text to generate preview</string>
+    <string name="btn_print_barcode">Print Barcode</string>
+    
+    <!-- Barcode Format Options -->
+    <string name="barcode_format_label">Format</string>
+    <string name="width_label">Width</string>
+    <string name="barcode_format_qr_code">QR Code</string>
+    <string name="barcode_format_data_matrix">Data Matrix</string>
+    <string name="barcode_format_pdf417">PDF417</string>
+    <string name="barcode_format_aztec">Aztec</string>
+    <string name="barcode_format_code128">Code 128</string>
+    <string name="barcode_format_code39">Code 39</string>
+    <string name="barcode_format_ean13">EAN-13</string>
+    <string name="barcode_format_upca">UPC-A</string>
+    
+    <!-- Label Design -->
+    <string name="label_print_title">Label Design</string>
+    <string name="label_size_title">Label Size</string>
+    <string name="label_size_40x30">40x30mm\n(Standard)</string>
+    <string name="label_size_50x30">50x30mm\n(Wide)</string>
+    <string name="label_size_40x60">40x60mm\n(Long)</string>
+    <string name="label_size_custom">Custom\nSize</string>
+    <string name="label_custom_width">Width (mm)</string>
+    <string name="label_custom_height">Length (mm)</string>
+    <string name="label_width_hint">≤55</string>
+    <string name="label_height_hint">Any</string>
+    <string name="label_content">Label Content</string>
+    <string name="label_content_hint">Enter label text content…\n\nExample:\nApple\nFuji Red\n$5.99/lb</string>
+    <string name="btn_print_label">Print Label</string>
+    <string name="toast_width_exceed">Width cannot exceed 55mm</string>
+    <string name="toast_size_invalid">Please enter valid size</string>
+    
+    <!-- Image Print -->
+    <string name="image_print_title">Image Print</string>
+    <string name="btn_select_image">Select Image</string>
+    <string name="btn_print_image">Print Image</string>
+    <string name="image_preview_empty">Click button to select image to print</string>
+    
+    <!-- Toast Messages -->
+    <string name="toast_connect_printer_first">Please connect printer first</string>
+    <string name="toast_input_empty">Please enter content</string>
+    <string name="toast_print_success">Print successful</string>
+    <string name="toast_print_failed">Print failed</string>
+    <string name="toast_no_image_selected">Please select image first</string>
+    
+    <!-- Permissions -->
+    <string name="permission_bluetooth_title">Bluetooth Permission Required</string>
+    <string name="permission_bluetooth_message">BLEPRINT needs Bluetooth permission to connect to the printer.\n\nThe following permissions are required based on your system version:\n• Android 12 and above: Bluetooth connect and scan permissions\n• Android 10-11: Bluetooth and location permissions (system requirement, app does not use location)</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_later">Later</string>
+    <string name="permission_denied_title">Permission Denied</string>
+    <string name="permission_denied_message">The app needs Bluetooth permission to connect to the printer.\n\nPlease click "Go to Settings" to enable permissions manually:\nSettings → Apps → BLEPRINT → Permissions</string>
+    <string name="permission_denied_settings">Go to Settings</string>
+    <string name="permission_denied_cancel">Cancel</string>
+    <string name="permission_ok">OK</string>
+    <string name="permission_granted">Bluetooth permission granted</string>
+    <string name="permission_required_for_printer">Bluetooth permission required to connect printer</string>
+    
+    <!-- Print Density Settings -->
+    <string name="print_density_title">Print Density</string>
+    <string name="print_density_light">Light</string>
+    <string name="print_density_normal">Normal</string>
+    <string name="print_density_dark">Dark</string>
+    <string name="print_density_adjust">Fine Tune</string>
+    
+    <!-- Java Code Error Messages -->
+    <string name="error_bitmap_empty">Bitmap is empty</string>
+    <string name="error_printer_not_connected">Printer not connected</string>
+    <string name="error_density_command_failed">Failed to send density command (continue printing): </string>
+    <string name="error_text_conversion_failed">Text conversion failed: </string>
+    <string name="error_barcode_type_unsupported">Unsupported barcode type: </string>
+    <string name="error_barcode_conversion_failed">Barcode conversion failed: </string>
+    <string name="error_label_conversion_failed">Label conversion failed: </string>
+    <string name="error_barcode_generation_failed">Barcode generation failed: </string>
+    <string name="error_qrcode_generation_failed">QR code generation failed: </string>
+    <string name="error_ean13_format">EAN-13 requires 12 digits (e.g., 123456789012)</string>
+    <string name="error_upca_format">UPC-A requires 11 digits (e.g., 12345678901)</string>
+    <string name="default_label_content">Label Content</string>
+    <string name="error_storage_permission_required">Storage permission required to select image</string>
+    <string name="device_unnamed">Unnamed Device</string>
+    <string name="error_bluetooth">Bluetooth error: </string>
+    <string name="status_connected">Connected</string>
+    <string name="label_price">Price: </string>
+    <string name="label_tag">Label: </string>
+</resources>
